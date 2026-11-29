@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.10.32",
+      "date": "2026-11-29",
+      "notes": [
+        "Armor switch now uses your best set above the durability limit when no undamaged set is left.",
+        "Auto Goblin now writes to the game log why it buys nothing.",
+        "Fixed a crash when starting Minecraft after installing Forge."
+      ]
+    },
+    {
       "version": "1.10.31",
       "date": "2026-11-24",
       "notes": [

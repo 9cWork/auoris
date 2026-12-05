@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.10.33",
+      "date": "2026-12-05",
+      "notes": [
+        "New NBT viewer: turn it on in the Inventory section, then hold N over an item to read its tags.",
+        "The mouse wheel scrolls them and Ctrl+C copies them."
+      ]
+    },
+    {
       "version": "1.10.32",
       "date": "2026-11-29",
       "notes": [

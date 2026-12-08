@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.10.35",
+      "date": "2026-12-08",
+      "notes": [
+        "Passwords Manager: saves the passwords you type in /login and /register, and logs in or registers for you when a server asks after you join.",
+        "A password per server, register once or twice, and more settings."
+      ]
+    },
+    {
       "version": "1.10.34",
       "date": "2026-12-05",
       "notes": [

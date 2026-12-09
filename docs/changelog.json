@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.10.37",
+      "date": "2026-12-09",
+      "notes": [
+        "Addons load without restarting the game: add an addon in the launcher and it shows up in the menu of an open game.",
+        "Criticals is no longer part of Auoris Addons."
+      ]
+    },
+    {
       "version": "1.10.36",
       "date": "2026-12-08",
       "notes": [

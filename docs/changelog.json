@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.10.36",
+      "date": "2026-12-08",
+      "notes": [
+        "New Auto Reconnect module: joins the server again by itself after you lose the connection (wait time and number of tries can be changed).",
+        "Fixed: resource packs with colored names turning off when you start Auoris after playing on another client."
+      ]
+    },
+    {
       "version": "1.10.35",
       "date": "2026-12-08",
       "notes": [

@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "version": "1.10.38",
+      "date": "2026-12-10",
+      "notes": [
+        "Module settings changed outside the game now apply in a running game, no restart needed"
+      ]
+    },
+    {
       "version": "1.10.37",
       "date": "2026-12-09",
       "notes": [

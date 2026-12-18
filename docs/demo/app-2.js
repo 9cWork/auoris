@@ -3388,6 +3388,7 @@ function loadMinecraft() {
   $('mcMem').value = mem; $('mcMemLbl').textContent = mem + ' GB'; mcMemFill();
   $('mcHide').checked = !!prefs.mc_hide_launcher;
   $('mcHideLoad').checked = prefs.mc_hide_loading !== false;
+  $('mcJava').value = prefs.mc_java || 17;
   mcToggleOfSection(); mcInitSettings();
   mcSwitchTab('play');
   mcCosmeticsInit();
@@ -4209,6 +4210,7 @@ $('mcLoader').onchange = () => {   // remembered per Minecraft version
 const mcMemFill = () => $('mcMem').style.setProperty('--p', ($('mcMem').value - $('mcMem').min) / ($('mcMem').max - $('mcMem').min) * 100 + '%');
 $('mcMem').oninput = () => { $('mcMemLbl').textContent = $('mcMem').value + ' GB'; mcMemFill(); };
 $('mcMem').onchange = () => api().set_setting('mc_mem_gb', parseInt($('mcMem').value, 10));
+$('mcJava').onchange = () => api().set_setting('mc_java', prefs.mc_java = parseInt($('mcJava').value, 10));
 $('mcHide').onchange = () => api().set_setting('mc_hide_launcher', $('mcHide').checked);
 $('mcHideLoad').onchange = () => api().set_setting('mc_hide_loading', $('mcHideLoad').checked);
 function mcInitSettings() {

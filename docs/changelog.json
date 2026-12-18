@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.10.42",
+      "date": "2026-12-18",
+      "notes": [
+        "Auoris is available again.",
+        "Minecraft 1.8.9 can now run on Java 25: pick it under Java and memory."
+      ]
+    },
+    {
       "version": "1.10.40",
       "date": "2026-12-16",
       "notes": [

@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src data:; connect-src 'self'; frame-src about: blob: data:; base-uri 'none'; form-action 'none'"><script src="demo.js" data-version="1.10.40"></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src data:; connect-src 'self'; frame-src about: blob: data:; base-uri 'none'; form-action 'none'"><script src="demo.js" data-version="1.10.42"></script>
 <title>Auoris</title>
 <style>
   :root {
@@ -2557,6 +2557,7 @@
         <div class="mcsec">
           <h4>Java and memory</h4>
           <div class="mcmem"><span class="muted small">Memory</span><input type="range" id="mcMem" min="1" max="16" step="1"><b id="mcMemLbl"></b></div>
+          <select class="setsel" id="mcJava" title="The Java 1.8.9 with mods runs on. It falls back to Java 8 if the game doesn't start."><option value="17">Java 17 for 1.8.9</option><option value="25">Java 25 for 1.8.9</option></select>
           <input class="setsel" id="mcJvm" maxlength="400" placeholder="Java options, e.g. -XX:+UseG1GC" autocomplete="off" spellcheck="false">
           <p class="muted small">Only -X, -XX and -D flags are accepted.</p>
         </div>

@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "version": "1.10.43",
+      "date": "2026-12-21",
+      "notes": [
+        "You can now launch Minecraft 1.18.2 with Fabric, Sodium and Java 17.",
+        "This version supports your own Fabric mods and does not include the in-game Auoris client."
+      ]
+    },
+    {
       "version": "1.10.42",
       "date": "2026-12-18",
       "notes": [

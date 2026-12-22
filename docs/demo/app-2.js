@@ -4100,7 +4100,7 @@ async function loadMcVersions() {
   try {
     const versions = await api().mc_versions();
     const last = prefs.mc_last_version && versions.includes(prefs.mc_last_version) ? prefs.mc_last_version : '1.8.9';
-    $('mcVersion').innerHTML = versions.map(v => `<option value="${esc(v)}"${v === last ? ' selected' : ''}>${esc(v)}${(v === '1.8.9' || v === '1.12.2') ? ' - with the Auoris client' : ' - without the Auoris client (yet)'}</option>`).join('');
+    $('mcVersion').innerHTML = versions.map(v => `<option value="${esc(v)}"${v === last ? ' selected' : ''}>${esc(v)} - ${esc(mcVerLabel(v))}</option>`).join('');
     mcToggleOfSection(); mcSyncLaunchSub();
   } catch (e) {}
   mcLoadLoaders();
@@ -4175,6 +4175,7 @@ function mcSyncLaunchSub() {
 // #mcVersion stays as the hidden holder of the choice.
 let mcInstalled = null;   // { version: true/false }, asked of the game folders once per launch
 function mcVerLabel(v) {
+  if (v === '1.18.2') return 'Fabric + Sodium';
   const l = mcDefaultLoader(v);
   return (v === '1.8.9' || v === '1.12.2' || v === '1.7.10') ? 'Forge · Auoris Client' : (v === '1.21.11' || v === '26.3') ? 'Fabric · Auoris Client' : l === 'fabric' ? 'Fabric' : l === 'optifine' ? 'OptiFine' : 'Forge';
 }

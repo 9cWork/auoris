@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "1.10.44",
+      "date": "2026-12-23",
+      "notes": [
+        "Armor switch now takes all four pieces from the same inventory row when you carry two of the same set.",
+        "It only mixes rows when no row has the whole set.",
+        "Armor switch no longer leaves a second helmet showing when the server closes your inventory during the switch.",
+        "If a switch is interrupted, it now finishes the set it started."
+      ]
+    },
+    {
       "version": "1.10.43",
       "date": "2026-12-21",
       "notes": [
